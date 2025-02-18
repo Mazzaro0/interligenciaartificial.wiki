@@ -131,7 +131,7 @@ Arquivo Intents
 ![](https://github.com/Mazzaro0/interligenciaartificial/blob/fe90f736b5302eb25ac204b84c4b2531b5319605/exemplochat%20(1).jpeg)
 
 
-![](https://github.com/Mazzaro0/interligenciaartificial/blob/fe90f736b5302eb25ac204b84c4b2531b5319605/exemplochat%20(5).jpeg)
+![](https://github.com/Mazzaro0/interligenciaartificial/blob/fe90f736b5302eb25ac204b84c4b2531b5319605/exemploschat%20(5).jpeg)
 
 
 
