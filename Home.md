@@ -141,5 +141,11 @@ Exemplos:
 ![](https://github.com/Mazzaro0/interligenciaartificial/blob/fe90f736b5302eb25ac204b84c4b2531b5319605/exemplochat%20(3).jpeg)
 
 
+Links:
+
+[Vídeo](https://youtu.be/2V_WQsmp1Wg)
+
+
+
 
 
