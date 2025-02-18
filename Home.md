@@ -124,9 +124,12 @@ Conclusão:
 
 Este chatbot foi projetado para fornecer informações claras e úteis sobre o programa PIPE da FAPESP, abordando questões sobre o processo de inscrição, requisitos, financiamento e muito mais. Cada intenção está bem definida e preparada para responder às perguntas dos usuários, ajudando-os a entender e interagir com o programa de forma eficiente.
 
-**Exemplos de Conversas**
+## **Exemplos de Conversas**
+
 Arquivo Intents
+
 ![](https://github.com/Mazzaro0/interligenciaartificial/blob/fe90f736b5302eb25ac204b84c4b2531b5319605/exemplochat%20(1).jpeg)
+
 
 Exemplos:
 ![](https://github.com/Mazzaro0/interligenciaartificial/blob/fe90f736b5302eb25ac204b84c4b2531b5319605/exemplochat%20(2).jpeg)
