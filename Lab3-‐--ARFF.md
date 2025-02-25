@@ -22,6 +22,10 @@ Após o pré-processamento, o modelo de Árvore de Decisão foi treinado com uma
 
 [Arquivo Bank.arff](https://github.com/Mazzaro0/interligenciaartificial/blob/9fc24a2e5ca70a174d9ca7a9a424fd68a5939147/bank_fixed.arff)
 
+### Árvore de Decisão:
+
+
+
 ## Matriz de confusão:
 
 [[741,  66]
