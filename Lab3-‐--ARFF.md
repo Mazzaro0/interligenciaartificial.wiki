@@ -24,7 +24,7 @@ Após o pré-processamento, o modelo de Árvore de Decisão foi treinado com uma
 
 ### Árvore de Decisão:
 
-
+![](https://github.com/Mazzaro0/interligenciaartificial/blob/958b1bb28bd84f4e95621f990d9d7c6851bffb7b/arvorebank.png)
 
 ## Matriz de confusão:
 
