@@ -1,46 +1,48 @@
-Relatório: Análise de Aprendizado Indutivo
+# Relatório: Análise de Aprendizado Indutivo
 
-# 1. Introdução
+# Introdução
 
-Este relatório apresenta a análise de aprendizado indutivo utilizando três conjuntos de dados em formato ARFF. Foram utilizados os arquivos fornecidos (CriterioProvas.arff e bank.arff), além de um novo arquivo criado baseado no exemplo da Partida de Tênis.
+Este relatório apresenta a análise de aprendizado indutivo utilizando três conjuntos de dados no formato ARFF. Foram utilizados os arquivos fornecidos (CriterioProvas.arff e bank.arff), além de um novo dataset criado baseado no exemplo da Partida de Tênis. O algoritmo empregado na análise foi a Árvore de Decisão (DecisionTreeClassifier), amplamente utilizado em classificação supervisionada.
 
-# 2. Análise dos Dados
+# Análise dos Dados
 
-## 2.1 CriterioProvas.arff
+## CriterioProvas.arff
 
-O arquivo apresentou problemas no carregamento: a coluna de saída (resultado) continha apenas valores ausentes (NaN).
+O dataset apresentou problemas no carregamento: a coluna de saída (resultado) continha apenas valores ausentes (NaN).
 
-Isso impossibilitou a criação de uma árvore de decisão.
+Isso impossibilitou o treinamento do modelo de classificação.
 
-Necessário corrigir o arquivo original para prosseguir com a análise.
+Para prosseguir com a análise, seria necessário revisar e corrigir o arquivo original.
 
-## 2.2 Bank.arff
+## Bank.arff
 
-Foi necessária uma correção nos espaços inconsistentes na coluna de meses.
+Foi necessária a correção de inconsistências nos valores nominais, especialmente na formatação dos meses.
 
-Após o processamento, a árvore de decisão foi treinada com uma divisão de 80% treino e 20% teste.
+Após o pré-processamento, o modelo de Árvore de Decisão foi treinado com uma divisão de 80% treino e 20% teste.
 
-Matriz de confusão:
+## Matriz de confusão:
 
 [[741,  66]
-[ 50,  48]]
+ [ 50,  48]]
 
-Métricas do modelo:
+## Desempenho do modelo:
 
-Precisão geral: 87%
+Acurácia geral: 87%
 
-A classe 1 (subscribed) teve baixo desempenho (42% precisão e 49% recall), indicando desbalanceamento.
+Classe 0 (não subscribed): Alta precisão e recall.
 
-## 2.3 Partida de Tênis (Novo ARFF)
+Classe 1 (subscribed): Desempenho inferior (42% precisão, 49% recall), sugerindo desbalanceamento nas classes.
 
-Criado um novo conjunto de dados baseado na decisão de jogar tênis, considerando clima, temperatura, umidade e vento.
+Partida de Tênis (Novo ARFF)
 
-O arquivo partida_tenis.arff foi gerado corretamente para futuros experimentos.
+Criado um dataset baseado na decisão de jogar tênis, considerando atributos como clima, temperatura, umidade e vento.
 
-# 3. Conclusão
+O arquivo partida_tenis.arff foi gerado corretamente e pode ser utilizado para novos testes com modelos de aprendizado supervisionado.
 
-O dataset CriterioProvas.arff apresentou problemas e requer correção.
+# Conclusão
 
-O dataset bank.arff teve bons resultados, mas com desbalanceamento de classes.
+O dataset CriterioProvas.arff apresentou problemas estruturais que impedem a modelagem, necessitando revisão.
 
-O novo dataset partida_tenis.arff foi gerado com sucesso e pode ser utilizado para novas análises
+O dataset bank.arff teve bons resultados, mas o modelo apresentou dificuldades na classificação da classe minoritária, evidenciando um problema de desbalanceamento.
+
+O novo dataset partida_tenis.arff foi criado com sucesso e pode ser explorado em futuras análises de aprendizado indutivo.
