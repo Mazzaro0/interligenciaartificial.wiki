@@ -40,6 +40,10 @@ Criado um dataset baseado na decisão de jogar tênis, considerando atributos co
 
 O arquivo partida_tenis.arff foi gerado corretamente e pode ser utilizado para novos testes com modelos de aprendizado supervisionado.
 
+## Matriz de confusão:
+
+![](https://github.com/Mazzaro0/interligenciaartificial/blob/c0348689d724af3263b48a305acf6c0ca904a263/matriztenis.png)
+
 ### Árvore de Decisão:
 
 ![](https://github.com/Mazzaro0/interligenciaartificial/blob/c8ac4432ea648a420c7317a09fc29e69ee18ce60/arvoretenis.png)
