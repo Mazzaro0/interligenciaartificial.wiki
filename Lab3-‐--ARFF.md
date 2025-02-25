@@ -20,6 +20,8 @@ Foi necessária a correção de inconsistências nos valores nominais, especialm
 
 Após o pré-processamento, o modelo de Árvore de Decisão foi treinado com uma divisão de 80% treino e 20% teste.
 
+[Arquivo Bank.arff](https://github.com/Mazzaro0/interligenciaartificial/blob/9fc24a2e5ca70a174d9ca7a9a424fd68a5939147/bank_fixed.arff)
+
 ## Matriz de confusão:
 
 [[741,  66]
