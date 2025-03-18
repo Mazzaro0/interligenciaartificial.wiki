@@ -46,7 +46,15 @@ Teste 5 (log( | x | +1)) | (10,)
 
 
 <h3>3.2 Gráficos dos Melhores Resultados</h3>
-<p>(<em>Inserir aqui os gráficos gerados para cada teste</em>)</p>
+
+![](https://github.com/Mazzaro0/interligenciaartificial/blob/61a47e1d516b6f8daff6e82888dcecfcf62fa009/Teste2.png)
+
+![](https://github.com/Mazzaro0/interligenciaartificial/blob/61a47e1d516b6f8daff6e82888dcecfcf62fa009/Teste3.png)
+
+![](https://github.com/Mazzaro0/interligenciaartificial/blob/61a47e1d516b6f8daff6e82888dcecfcf62fa009/Teste4.png)
+
+![](https://github.com/Mazzaro0/interligenciaartificial/blob/61a47e1d516b6f8daff6e82888dcecfcf62fa009/Teste5.png)
+
 <h2>4. Código-Fonte</h2>
 <p>O código-fonte pode ser acessado no seguinte repositório do GitHub:
 <a href="https://github.com/seu-usuario/seu-repositorio"><strong>Link para o repositório</strong></a></p>
