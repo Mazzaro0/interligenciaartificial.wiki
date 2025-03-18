@@ -57,16 +57,8 @@ Teste 5 (log( | x | +1)) | (10,)
 
 <h2>4. Código-Fonte</h2>
 <p>O código-fonte pode ser acessado no seguinte repositório do GitHub:
-<a href="https://github.com/seu-usuario/seu-repositorio"><strong>Link para o repositório</strong></a></p>
+[Colab](https://colab.research.google.com/drive/11IQIR9Pm6cOcLqJtUoslf5BygQxct6EN?usp=sharing)
+[GitHub](https://github.com/Mazzaro0/interligenciaartificial/blob/6e29b465af47a42a8c03e937f1dbccd1d4d8aed5/lab5_i_a.py)</p>
 <h2>5. Conclusão</h2>
 <p>Os resultados mostram que diferentes arquiteturas influenciam a capacidade de aproximação das funções. Modelos mais complexos podem melhorar a precisão, mas podem também introduzir variabilidade no erro. A análise detalhada dos erros e gráficos auxilia na escolha da melhor configuração para cada função específica.</p>
 <hr>
-<p><strong>Instruções Finais:</strong></p>
-<ol>
-<li><strong>Rode o código</strong>, preencha a tabela de erros médios e desvios padrão.</li>
-<li><strong>Salve os gráficos gerados</strong> e adicione ao relatório.</li>
-<li><strong>Crie um repositório no GitHub e coloque o link no relatório.</strong></li>
-<li><strong>Entregue o relatório conforme solicitado.</strong></li>
-</ol></body></html><!--EndFragment-->
-</body>
-</html># Relatório - Aproximação de Funções com Redes Neurais
