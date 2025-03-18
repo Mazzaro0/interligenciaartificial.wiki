@@ -57,6 +57,7 @@ Teste 5 (log( | x | +1)) | (10,)
 
 <h2>4. Código-Fonte</h2>
 O código-fonte pode ser acessado no seguinte repositório do GitHub:
+
 [Colab](https://colab.research.google.com/drive/11IQIR9Pm6cOcLqJtUoslf5BygQxct6EN?usp=sharing)
 
 [GitHub](https://github.com/Mazzaro0/interligenciaartificial/blob/6e29b465af47a42a8c03e937f1dbccd1d4d8aed5/lab5_i_a.py)
