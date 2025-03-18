@@ -31,21 +31,20 @@
 
 Teste | Arquitetura | Erro Médio | Desvio Padrão
 -- | -- | -- | --
-Teste 2 (cos(x)) | (10,) | X.XXXXX | X.XXXXX
-  | (20,10) | X.XXXXX | X.XXXXX
-  | (50,20,10) | X.XXXXX | X.XXXXX
-Teste 3 (exp(-0.1x²)) | (10,) | X.XXXXX | X.XXXXX
-  | (20,10) | X.XXXXX | X.XXXXX
-  | (50,20,10) | X.XXXXX | X.XXXXX
-Teste 4 (sin(x) * cos(x)) | (10,) | X.XXXXX | X.XXXXX
-  | (20,10) | X.XXXXX | X.XXXXX
-  | (50,20,10) | X.XXXXX | X.XXXXX
+Teste 2 (cos(x)) | (10,) | 0.44665 | 0.10922
+  | (20,10) | 0.02271 | 0.01122
+  | (50,20,10) | 0.00936 | 0.01032
+Teste 3 (exp(-0.1x²)) | (10,) | 0.04519 | 0.02362
+  | (20,10) | 0.00785 | 0.00566
+  | (50,20,10) | 0.00246 | 0.00131
+Teste 4 (sin(x) * cos(x)) | (10,) | 0.14435 | 0.00961
+  | (20,10) | 0.11848 | 0.00462
+  | (50,20,10) | 0.09445 | 0.04081
 Teste 5 (log( | x | +1)) | (10,)
-  | (20,10) | X.XXXXX | X.XXXXX
-  | (50,20,10) | X.XXXXX | X.XXXXX
+  | (20,10) | 0.02050 | 0.00701
+  | (50,20,10) | 0.03084 | 0.02939
 
 
-<p>(<em>Os valores exatos devem ser preenchidos após a execução do código</em>)</p>
 <h3>3.2 Gráficos dos Melhores Resultados</h3>
 <p>(<em>Inserir aqui os gráficos gerados para cada teste</em>)</p>
 <h2>4. Código-Fonte</h2>
@@ -95,20 +94,18 @@ Cada modelo foi treinado 10 vezes, e foram calculados o erro médio e o desvio p
 
 | Teste | Arquitetura | Erro Médio | Desvio Padrão |
 |-------|-------------|------------|---------------|
-| Teste 2 (cos(x)) | (10,) | X.XXXXX | X.XXXXX |
-|  | (20,10) | X.XXXXX | X.XXXXX |
-|  | (50,20,10) | X.XXXXX | X.XXXXX |
-| Teste 3 (exp(-0.1x²)) | (10,) | X.XXXXX | X.XXXXX |
-|  | (20,10) | X.XXXXX | X.XXXXX |
-|  | (50,20,10) | X.XXXXX | X.XXXXX |
-| Teste 4 (sin(x) * cos(x)) | (10,) | X.XXXXX | X.XXXXX |
-|  | (20,10) | X.XXXXX | X.XXXXX |
-|  | (50,20,10) | X.XXXXX | X.XXXXX |
-| Teste 5 (log(|x|+1)) | (10,) | X.XXXXX | X.XXXXX |
-|  | (20,10) | X.XXXXX | X.XXXXX |
-|  | (50,20,10) | X.XXXXX | X.XXXXX |
-
-(*Os valores exatos devem ser preenchidos após a execução do código*)
+| Teste 2 (cos(x)) | (10,) | 0.44665 | 0.10922 |
+|  | (20,10) | 0.02271 | 0.01122 |
+|  | (50,20,10) | 0.00936 | 0.01032 |
+| Teste 3 (exp(-0.1x²)) | (10,) | 0.04519 | 0.02362 |
+|  | (20,10) | 0.00785 | 0.00566 |
+|  | (50,20,10) | 0.00246 | 0.00131 |
+| Teste 4 (sin(x) * cos(x)) | (10,) | 0.14435 | 0.00961 |
+|  | (20,10) | 0.11848 | 0.00462 |
+|  | (50,20,10) | 0.09445 | 0.04081 |
+| Teste 5 (log(|x|+1)) | (10,) | 0.14330 | 0.18921 |
+|  | (20,10) | 0.02050 | 0.00701 |
+|  | (50,20,10) | 0.03084 | 0.02939 |
 
 ### 3.2 Gráficos dos Melhores Resultados
 
