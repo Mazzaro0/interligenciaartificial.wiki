@@ -56,9 +56,9 @@ Teste 5 (log( | x | +1)) | (10,)
 ![](https://github.com/Mazzaro0/interligenciaartificial/blob/61a47e1d516b6f8daff6e82888dcecfcf62fa009/Teste5.png)
 
 <h2>4. Código-Fonte</h2>
-<p>O código-fonte pode ser acessado no seguinte repositório do GitHub:
+O código-fonte pode ser acessado no seguinte repositório do GitHub:
 [Colab](https://colab.research.google.com/drive/11IQIR9Pm6cOcLqJtUoslf5BygQxct6EN?usp=sharing)
-[GitHub](https://github.com/Mazzaro0/interligenciaartificial/blob/6e29b465af47a42a8c03e937f1dbccd1d4d8aed5/lab5_i_a.py)</p>
+[GitHub](https://github.com/Mazzaro0/interligenciaartificial/blob/6e29b465af47a42a8c03e937f1dbccd1d4d8aed5/lab5_i_a.py)
 <h2>5. Conclusão</h2>
 <p>Os resultados mostram que diferentes arquiteturas influenciam a capacidade de aproximação das funções. Modelos mais complexos podem melhorar a precisão, mas podem também introduzir variabilidade no erro. A análise detalhada dos erros e gráficos auxilia na escolha da melhor configuração para cada função específica.</p>
 <hr>
